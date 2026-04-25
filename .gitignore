@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment variables (keep secrets out of GitHub)
+.env
+**/.env
+
+# Uploaded files (user uploads — don't commit)
+backend/uploads/
+
+# Build outputs
+dist/
+**/dist/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
